@@ -1,0 +1,6 @@
+Provider Types
+ 
+1.Provider - Immutable Provider readonly
+2.State Provider  - Immutable, Mutable by its notifier method 
+3.State Notifier and State Notifier Provider
+4.Change Notifier - mutable by default there is no notifier method directly we can mutate(nut not recommended)
